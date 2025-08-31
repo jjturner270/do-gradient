@@ -1815,19 +1815,20 @@
   resolved "https://registry.yarnpkg.com/@pkgr/core/-/core-0.2.9.tgz#d229a7b7f9dac167a156992ef23c7f023653f53b"
   integrity sha512-QNqXyfVS2wm9hweSYD2O7F0G06uurj9kZ96TRQE5Y9hU7+tgdZwIkbAKc5Ocy1HxEY2kuDQa6cQ1WRs/O5LFKA==
 
-"@playwright/mcp@^0.0.32":
-  version "0.0.32"
-  resolved "https://registry.yarnpkg.com/@playwright/mcp/-/mcp-0.0.32.tgz#5a4ed356f248325fdc72c53aeb9b52d2b43a61fd"
-  integrity sha512-1pEULH5zF+NuUCBGRDEei7+Qv1pbkscaR0z3fKjAp7CsrS1DAgu62DHwCSbkTulXkd5nY1TdCCr4oK+shCB7Eg==
+"@playwright/mcp@^0.0.35":
+  version "0.0.35"
+  resolved "https://registry.yarnpkg.com/@playwright/mcp/-/mcp-0.0.35.tgz#cdc45ce48250080f0bfff5daed15c8e610ba51f8"
+  integrity sha512-//bbcKZVKahxmbrXBu2DViVFhIl9BRkn3cWavwP1H+HdUgjGRAfxd2I16idRGCc9Vtk3BGrZ4hnZxMw+52VT0g==
   dependencies:
     "@modelcontextprotocol/sdk" "^1.16.0"
     commander "^13.1.0"
     debug "^4.4.1"
     dotenv "^17.2.0"
     mime "^4.0.7"
-    playwright "1.55.0-alpha-1752701791000"
-    playwright-core "1.55.0-alpha-1752701791000"
+    playwright "1.55.0-alpha-2025-08-12"
+    playwright-core "1.55.0-alpha-2025-08-12"
     ws "^8.18.1"
+    zod "^3.24.1"
     zod-to-json-schema "^3.24.4"
 
 "@rtsao/scc@^1.1.0":
@@ -7369,10 +7370,10 @@ playwright-core@1.54.1:
   resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.54.1.tgz#d32edcce048c9d83ceac31e294a7b60ef586960b"
   integrity sha512-Nbjs2zjj0htNhzgiy5wu+3w09YetDx5pkrpI/kZotDlDUaYk0HVA5xrBVPdow4SAUIlhgKcJeJg4GRKW6xHusA==
 
-playwright-core@1.55.0-alpha-1752701791000:
-  version "1.55.0-alpha-1752701791000"
-  resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.55.0-alpha-1752701791000.tgz#848ae8360d2370e2df4cf27c07083928521d965c"
-  integrity sha512-mQhzhjJMiqnGNnYZv7M4yk1OcNTt1E72jrTLO7EqZuoeat4+qpcU0/mbK+RcTEass5a9YheoVFh6OIhruFMGVg==
+playwright-core@1.55.0-alpha-2025-08-12:
+  version "1.55.0-alpha-2025-08-12"
+  resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.55.0-alpha-2025-08-12.tgz#2f2ee74415ed5e0a5ef1d9a5a1b579d17167dc2e"
+  integrity sha512-4uxOd9xmeF6gqdsORzzlXd7p795vcACOiAGVHHEiTuFXsD83LYH+0C/SYLWB0Z+fAq4LdKGsy0qEfTm0JkY8Ig==
 
 playwright@1.54.1:
   version "1.54.1"
@@ -7383,12 +7384,12 @@ playwright@1.54.1:
   optionalDependencies:
     fsevents "2.3.2"
 
-playwright@1.55.0-alpha-1752701791000:
-  version "1.55.0-alpha-1752701791000"
-  resolved "https://registry.yarnpkg.com/playwright/-/playwright-1.55.0-alpha-1752701791000.tgz#c98fabc77be6267f2cda19bcc4e55af0c381e0c6"
-  integrity sha512-PA3TvDz7uQ+Pde0uaii5/WpU5vntRJsYFsaSPoBzywIqzYFO1ugk1ZZ0q6z4/xHq0ha1UClvsv3P77B+u1fi+w==
+playwright@1.55.0-alpha-2025-08-12:
+  version "1.55.0-alpha-2025-08-12"
+  resolved "https://registry.yarnpkg.com/playwright/-/playwright-1.55.0-alpha-2025-08-12.tgz#7f63b5980d0fb5d590a829022ea5f5454a270ca8"
+  integrity sha512-daZPM5gX0VTG6ae3/qOpEKc9NxoavkM2lfL0UIzTG0k+yK8ZeSPYo63iewZhVANsWRm0BT+XQ1NniAUOwWQ+xA==
   dependencies:
-    playwright-core "1.55.0-alpha-1752701791000"
+    playwright-core "1.55.0-alpha-2025-08-12"
   optionalDependencies:
     fsevents "2.3.2"
 
@@ -9042,7 +9043,7 @@ zod-to-json-schema@^3.24.1, zod-to-json-schema@^3.24.4:
   resolved "https://registry.yarnpkg.com/zod-to-json-schema/-/zod-to-json-schema-3.24.6.tgz#5920f020c4d2647edfbb954fa036082b92c9e12d"
   integrity sha512-h/z3PKvcTcTetyjl1fkj79MHNEjm+HpD6NXheWjzOekY7kV+lwDYnHw+ivHkijnCSMz1yJaWBD9vu/Fcmk+vEg==
 
-zod@^3.23.8:
+zod@^3.23.8, zod@^3.24.1:
   version "3.25.76"
   resolved "https://registry.yarnpkg.com/zod/-/zod-3.25.76.tgz#26841c3f6fd22a6a2760e7ccb719179768471e34"
   integrity sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==
